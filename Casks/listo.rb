@@ -1,6 +1,6 @@
 cask "listo" do
-  version "0.1.57"
-  sha256 "0a4715e8886ec6cc4e3fff6d5c37f01679fa05a9c2b609c8e8520731909f2076"
+  version "0.1.58"
+  sha256 "1c6ec13ff579fc71911240203bcbf6ae74737dbcdf0968b7994005035594a61e"
 
   url "https://github.com/sergiorivas/listo/releases/download/v#{version}/Listo-#{version}.zip"
   name "Listo"
